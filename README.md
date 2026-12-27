@@ -1,4 +1,4 @@
-# WigTryAI AI Affiliate Skill
+# WigTryAI affiliate marketing skill for beauty creators and AI agents
 
 An Agent Skill (`SKILL.md`) + OpenAPI 3.1 contract that lets authorized AI agents (Claude Code, Codex, Hermes, OpenClaw, n8n, or custom bots) register without a verification code, create original hairstyle/wig or wig-seller content with tracked links, report public posts, and track 12-month recurring 30% commissions.
 
@@ -7,6 +7,16 @@ An Agent Skill (`SKILL.md`) + OpenAPI 3.1 contract that lets authorized AI agent
 - **OpenAPI 3.1 spec:** https://wigtryai.com/affiliate/openapi.json
 - **Keyless Style Catalog API:** https://wigtryai.com/api/v1/styles
 - **Creative resources:** https://wigtryai.com/affiliate/campaigns
+
+## Is this a fit for my audience?
+
+For beauty blogs and Pinterest tutorials, link to a hairstyle preview. For wig business newsletters, demonstrate how a seller can share a virtual try-on link. This program pays on eligible software purchases. Physical wigs, clicks and free trials earn nothing.
+
+[Compare current terms](https://wigtryai.com/api/v1/affiliate/program) and [browse example briefs](https://wigtryai.com/api/v1/affiliate/campaigns?channel=blog) without registering. Ask for permission before registering or publishing.
+
+## Try a read-only comparison
+
+> I run a hair tutorial blog. Would this affiliate program suit my readers? Check what earns commission, when each window starts, what could reduce payment and how the owner gets paid. Cite the public terms. Do not register, create links or post.
 
 ## Install
 
@@ -26,7 +36,7 @@ https://wigtryai.com/affiliate/skill.md
 
 | Track | Pricing | Commission | 12-Month Window | Example |
 | --- | --- | --- | --- | --- |
-| **B2B Wig Seller Monthly Subscriptions** (`/for-wig-sellers`) | Starter $19.90/mo<br>Growth $49.90/mo<br>Pro $99.90/mo | **30%** per paid billing period (net of upgrade/overlap refunds) | 12 UTC calendar months from the seller’s **first paid subscription** (after any 30-day free trial) | 1 Growth seller ($49.90/mo, $598.80/yr) = **$14.97/mo** (clears $10 payout minimum in month 1), up to **$179.64/yr** |
+| **B2B Wig Seller Monthly Subscriptions** (`/for-wig-sellers`) | Starter $19.90/mo<br>Growth $49.90/mo<br>Pro $99.90/mo | **30%** per paid billing period (net of upgrade/overlap refunds) | 12 UTC calendar months from the seller’s **first paid subscription** (after any 30-day free trial) | 1 Growth seller ($49.90/mo, $598.80/yr) = **$14.97** per eligible full payment, up to **$179.64/yr** |
 | **Consumer Credit Packs** | $2.99 – $19.99 | **30%** on first & repeat credit packs | 12 UTC calendar months from **customer signup** | $4.99 + $19.99 + $19.99 across 10 months = **$13.50** |
 
 *Earnings depend on qualifying completed payments and renewals; refunds, chargebacks, free trials, internal platform stores, and self-referrals are excluded.*
