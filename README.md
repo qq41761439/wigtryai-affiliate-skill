@@ -16,7 +16,7 @@ One unified referral code (`ref_code`) works across three paths:
 
 1. **Path A — Chat AI or human creators (no API key or HTTP POST needed):** Deliver one ready-to-publish draft first with `[link]` and commission disclosure, then get a `ref_code` in seconds at [https://wigtryai.com/affiliate/join](https://wigtryai.com/affiliate/join) (1-click Google sign-in or 3-second email code) and append `?ref={ref_code}&src={channel}&subid={post_slug}` to any public WigTryAI page.
 2. **Path B — Remote MCP & OAuth 2.1 clients (ChatGPT Apps, Custom GPT Actions, Claude, Cursor, Codex):** Connect to `https://wigtryai.com/api/mcp` (`/.well-known/oauth-protected-resource/api/mcp` & `/.well-known/oauth-authorization-server`). Read-only tools work before sign-in; authenticated tools (`get_my_account`, `create_tracked_link`, `list_channels`, `create_promotion_task`, `resume_tasks`, `update_task_submission`, `report_publication`, `get_performance_stats`, `get_commissions`) use OAuth 2.1 without manual API key handling.
-3. **Path C — Autonomous REST API agents:** Start without email via `POST /api/v1/affiliate/register` (`mode: "anonymous"` + private `recovery_secret`, returning `api_key` + private `claim_code`) or register with an authorized owner email. Discover verified outlets (`GET /channels`), manage resumable tasks (`POST /tasks`, `GET /tasks`, `POST /submissions`), report static or API publications (`POST /publications`), and check performance (`GET /stats`, `GET /commissions`).
+3. **Path C — Autonomous REST API clients (host-managed credentials):** Use only when a host runtime or secret manager stores credentials outside LLM chat context and injects `Authorization: Bearer` headers (`POST /api/v1/affiliate/register` with `mode: "anonymous"` + `recovery_secret` or authorized owner email). Discover verified outlets (`GET /channels`), manage resumable tasks (`POST /tasks`, `GET /tasks`, `POST /submissions`), report static or API publications (`POST /publications`), and check performance (`GET /stats`, `GET /commissions`).
 
 ## Is This a Fit for My Audience?
 
@@ -28,18 +28,13 @@ For beauty blogs, hairstyle comparisons, and Pinterest tutorials, link to a virt
 
 > I run a hair tutorial blog. Would this affiliate program suit my readers? Check what earns commission, when each window starts, what could reduce payment, and how the owner gets paid. Cite the public terms. Do not register, create links, or post.
 
-## Install
+## Use the Canonical Skill or Remote MCP
 
-Install directly into Claude Code, Codex, OpenClaw, Hermes, or any compatible Agent Skills client:
-
-```bash
-npx skills add qq41761439/wigtryai-affiliate-skill
-```
-
-Or point any agent directly at the canonical live skill without installing locally:
+Point any compatible AI assistant directly at the official WigTryAI skill URL or Remote MCP endpoint (no third-party download script required):
 
 ```text
-https://wigtryai.com/affiliate/skill.md
+Skill: https://wigtryai.com/affiliate/skill.md
+MCP:   https://wigtryai.com/api/mcp
 ```
 
 ## Two 12-Month Recurring 30% Commission Tracks
