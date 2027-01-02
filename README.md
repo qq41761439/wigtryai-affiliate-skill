@@ -86,3 +86,7 @@ WIGTRYAI_AFFILIATE_KEY=waf_... node scripts/verify-endpoints.mjs
 - [Static Attribution Link Builder & Validator CLI](./examples/link-builder/README.md)
 - [Face Shape & Wig Reference Guide (5 Face Shapes)](./FACE-SHAPE-WIG-GUIDE.md)
 - [B2B Wig Seller Referral Playbook (30% × 12mo)](./SELLER-REFERRAL-PLAYBOOK.md)
+- [Zero-Dependency cURL Endpoint Checker](./examples/curl-quickstart/README.md)
+- [Remote MCP JSON-RPC Read-Only Inspector CLI](./examples/mcp-inspector/README.md)
+- [Hair Loss & Sensitive Scalp Wig Buyer's Checklist](./MEDICAL-HAIR-LOSS-WIG-GUIDE.md)
+- [Creator & AI Agent Disclosure Cheatsheet](./DISCLOSURE-CHEATSHEET.md)
