@@ -94,3 +94,7 @@ WIGTRYAI_AFFILIATE_KEY=waf_... node scripts/verify-endpoints.mjs
 - [Affiliate Post Compliance Linter CLI](./examples/post-linter/README.md)
 - [Synthetic vs Heat-Friendly vs Human Hair Wigs Guide](./SYNTHETIC-VS-HUMAN-HAIR-WIGS.md)
 - [5-Minute Remote Wig Consultation Intake Checklist](./REMOTE-CONSULTATION-INTAKE.md)
+- [WinterCG Edge / Deno / Bun / Workers Quickstart](./examples/edge-quickstart/README.md)
+- [Campaign & Style Idea Picker CLI](./examples/idea-picker/README.md)
+- [Glueless vs Tape vs Lace Adhesive Wigs Guide](./GLUELESS-VS-ADHESIVE-WIGS.md)
+- [Pinterest Beauty Creator Affiliate Guide](./PINTEREST-CREATOR-GUIDE.md)
