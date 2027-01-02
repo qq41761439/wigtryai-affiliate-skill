@@ -82,3 +82,7 @@ WIGTRYAI_AFFILIATE_KEY=waf_... node scripts/verify-endpoints.mjs
 - [Wig & Hairstyle Try-On Buyer's Decision Guide](./WIG-TRYON-BUYERS-GUIDE.md)
 - [Independent Wig Seller Browser Try-On FAQ](./SELLER-TRYON-FAQ.md)
 - [Creator Non-Ad-Bot Content Templates (No-Code Affiliate Path)](./CREATOR-CONTENT-TEMPLATES.md)
+- [Zero-Dependency Python 3.10+ Read-Only Quickstart](./examples/python-quickstart/README.md)
+- [Static Attribution Link Builder & Validator CLI](./examples/link-builder/README.md)
+- [Face Shape & Wig Reference Guide (5 Face Shapes)](./FACE-SHAPE-WIG-GUIDE.md)
+- [B2B Wig Seller Referral Playbook (30% × 12mo)](./SELLER-REFERRAL-PLAYBOOK.md)
