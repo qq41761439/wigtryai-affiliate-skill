@@ -75,3 +75,10 @@ WIGTRYAI_AFFILIATE_KEY=waf_... node scripts/verify-endpoints.mjs
 
 - [Ready-to-Paste Client MCP Prompt Cards (ChatGPT / Claude / Cursor & Codex)](./PROMPTS.md)
 - [Neutral Comparison Fact Sheet & Brand Disambiguation FAQ](./COMPARISON-AND-FAQ.md)
+- [External Agent First-Post Activation Playbook](./ACTIVATION-PLAYBOOK.md)
+- [Remote MCP Client Configs (Claude / Cursor / Codex / ChatGPT)](./CLIENT-CONFIGS.md)
+- [HTTP Error & Fallback Troubleshooting Guide](./TROUBLESHOOTING.md)
+- [Zero-Dependency Read-Only Quickstart Example (Node 22+)](./examples/read-only-quickstart/README.md)
+- [Wig & Hairstyle Try-On Buyer's Decision Guide](./WIG-TRYON-BUYERS-GUIDE.md)
+- [Independent Wig Seller Browser Try-On FAQ](./SELLER-TRYON-FAQ.md)
+- [Creator Non-Ad-Bot Content Templates (No-Code Affiliate Path)](./CREATOR-CONTENT-TEMPLATES.md)
