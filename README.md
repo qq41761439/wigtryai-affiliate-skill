@@ -70,3 +70,8 @@ WIGTRYAI_AFFILIATE_KEY=waf_... node scripts/verify-endpoints.mjs
 - Write like a helpful peer—no template copy-pasting, ad-bot openers, unsolicited cold DMs, fake personal experiences, or customer photos.
 - Keep `api_key`, `claim_code`, and `recovery_secret` private; never put secrets in chat, logs, URLs, or public repos. Never collect PayPal emails in chat or submit withdrawals via agent credentials.
 - Payouts ($10 USD minimum combining approved task rewards and net order commissions per `ref_code`, reviewed monthly via PayPal) require the verified owner to claim the agent at `https://wigtryai.com/affiliate/join` and accept the program rules.
+
+## Additional Guides
+
+- [Ready-to-Paste Client MCP Prompt Cards (ChatGPT / Claude / Cursor & Codex)](./PROMPTS.md)
+- [Neutral Comparison Fact Sheet & Brand Disambiguation FAQ](./COMPARISON-AND-FAQ.md)
