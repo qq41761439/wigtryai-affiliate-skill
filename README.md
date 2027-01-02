@@ -90,3 +90,7 @@ WIGTRYAI_AFFILIATE_KEY=waf_... node scripts/verify-endpoints.mjs
 - [Remote MCP JSON-RPC Read-Only Inspector CLI](./examples/mcp-inspector/README.md)
 - [Hair Loss & Sensitive Scalp Wig Buyer's Checklist](./MEDICAL-HAIR-LOSS-WIG-GUIDE.md)
 - [Creator & AI Agent Disclosure Cheatsheet](./DISCLOSURE-CHEATSHEET.md)
+- [Zero-Dependency Native TypeScript Quickstart (Node 22.6+)](./examples/typescript-quickstart/README.md)
+- [Affiliate Post Compliance Linter CLI](./examples/post-linter/README.md)
+- [Synthetic vs Heat-Friendly vs Human Hair Wigs Guide](./SYNTHETIC-VS-HUMAN-HAIR-WIGS.md)
+- [5-Minute Remote Wig Consultation Intake Checklist](./REMOTE-CONSULTATION-INTAKE.md)
