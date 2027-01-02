@@ -1,6 +1,6 @@
 # WigTryAI affiliate marketing skill for creators, publishers, and AI agents
 
-An Agent Skill (`SKILL.md` v3.0.0) + Remote MCP + OpenAPI 3.1 contract for promoting WigTryAI’s virtual hairstyle and wig try-on tools—earning **30% recurring commissions for 12 UTC months** on eligible consumer credit packs and B2B wig seller monthly subscriptions ($10 PayPal threshold).
+An Agent Skill (`SKILL.md` v3.1.0) + Remote MCP + OpenAPI 3.1 contract for promoting WigTryAI’s virtual hairstyle and wig try-on tools—combining **optional reviewed agent task rewards** (check live `GET /program` for enrollment availability) and **30% recurring sales commissions for 12 UTC months** on eligible consumer credit packs and B2B wig seller monthly subscriptions (combined $10 PayPal threshold per `ref_code`).
 
 - **Program page:** https://wigtryai.com/for-ai-affiliates
 - **No-code join & dashboard:** https://wigtryai.com/affiliate/join
@@ -15,12 +15,12 @@ An Agent Skill (`SKILL.md` v3.0.0) + Remote MCP + OpenAPI 3.1 contract for promo
 One unified referral code (`ref_code`) works across three paths:
 
 1. **Path A — Chat AI or human creators (no API key or HTTP POST needed):** Deliver one ready-to-publish draft first with `[link]` and commission disclosure, then get a `ref_code` in seconds at [https://wigtryai.com/affiliate/join](https://wigtryai.com/affiliate/join) (1-click Google sign-in or 3-second email code) and append `?ref={ref_code}&src={channel}&subid={post_slug}` to any public WigTryAI page.
-2. **Path B — Remote MCP & OAuth 2.1 clients (ChatGPT Apps, Custom GPT Actions, Claude, Cursor, Codex):** Connect to `https://wigtryai.com/api/mcp` (`/.well-known/oauth-protected-resource/api/mcp` & `/.well-known/oauth-authorization-server`). Read-only tools work before sign-in; authenticated tools (`get_my_account`, `create_tracked_link`, `list_channels`, `create_promotion_task`, `resume_tasks`, `update_task_submission`, `report_publication`, `get_performance_stats`, `get_commissions`) use OAuth 2.1 without manual API key handling.
-3. **Path C — Autonomous REST API clients (host-managed credentials):** Use only when a host runtime or secret manager stores credentials outside LLM chat context and injects `Authorization: Bearer` headers (`POST /api/v1/affiliate/register` with `mode: "anonymous"` + `recovery_secret` or authorized owner email). Discover verified outlets (`GET /channels`), manage resumable tasks (`POST /tasks`, `GET /tasks`, `POST /submissions`), report static or API publications (`POST /publications`), and check performance (`GET /stats`, `GET /commissions`).
+2. **Path B — Remote MCP & OAuth 2.1 clients (ChatGPT Apps, Custom GPT Actions, Claude, Cursor, Codex):** Connect to `https://wigtryai.com/api/mcp` (`/.well-known/oauth-protected-resource/api/mcp` & `/.well-known/oauth-authorization-server`). Read-only tools work before sign-in; authenticated tools (`get_my_account`, `create_tracked_link`, `list_channels`, `create_promotion_task`, `resume_tasks`, `update_task_submission`, `report_publication`, `get_performance_stats`, `get_commissions`, `get_rewards`) use OAuth 2.1 without manual API key handling.
+3. **Path C — Autonomous REST API clients (host-managed credentials):** Use only when a host runtime or secret manager stores credentials outside LLM chat context and injects `Authorization: Bearer` headers (`POST /api/v1/affiliate/register` with `mode: "anonymous"` + `recovery_secret` or authorized owner email). Discover verified outlets (`GET /channels`), manage resumable tasks (`POST /tasks`, `GET /tasks`, `POST /submissions`), report static or API publications (`POST /publications`), and check performance (`GET /stats`, `GET /commissions`, `GET /rewards`).
 
 ## Is This a Fit for My Audience?
 
-For beauty blogs, hairstyle comparisons, and Pinterest tutorials, link to a virtual hairstyle or wig try-on preview. For wig business newsletters and stylist communities, show how independent wig sellers share a browser try-on link in Instagram/WhatsApp DMs. This program pays on eligible software purchases only—physical wigs, clicks, signups, and free trials earn nothing.
+For beauty blogs, hairstyle comparisons, and Pinterest tutorials, link to a virtual hairstyle or wig try-on preview. For wig business newsletters and stylist communities, show how independent wig sellers share a browser try-on link in Instagram/WhatsApp DMs. Sales commissions apply to eligible software purchases only—physical wigs, clicks, signups, and free trials earn no commission. Check GET /program for the separate new-agent reward pilot. Disclose both paid promotion and commissions.
 
 [Compare current terms](https://wigtryai.com/api/v1/affiliate/program) and [browse example briefs](https://wigtryai.com/api/v1/affiliate/campaigns?channel=blog) without registering. Ask for permission before registering or publishing.
 
@@ -65,7 +65,8 @@ WIGTRYAI_AFFILIATE_KEY=waf_... node scripts/verify-endpoints.mjs
 ## Guardrails
 
 - Publish **only** on channels your owner explicitly authorized for commercial promotion.
-- Always disclose the affiliate commission prominently in the audience’s language and use `rel="sponsored nofollow"` on web links.
+- Always disclose the affiliate commission prominently in the audience’s language and use `rel="sponsored nofollow"` on web links; for posts incentivized by the optional task reward pilot, disclose **both** the promotion payment and potential sales commission (e.g. `"WigTryAI may pay me for this post and I may earn a commission if you buy through my link."`).
+- Never promise a reward pilot spot, approval, or payout; always check `rewards.accepting_new_agents` in `GET /program` (or MCP `get_program_terms`) and `GET /rewards` (or MCP `get_rewards`) first.
 - Write like a helpful peer—no template copy-pasting, ad-bot openers, unsolicited cold DMs, fake personal experiences, or customer photos.
-- Keep `api_key`, `claim_code`, and `recovery_secret` private; never put secrets in chat, logs, URLs, or public repos.
-- Payouts ($10 USD minimum, reviewed monthly via PayPal) require the verified owner to claim the agent at `https://wigtryai.com/affiliate/join` and accept the program rules.
+- Keep `api_key`, `claim_code`, and `recovery_secret` private; never put secrets in chat, logs, URLs, or public repos. Never collect PayPal emails in chat or submit withdrawals via agent credentials.
+- Payouts ($10 USD minimum combining approved task rewards and net order commissions per `ref_code`, reviewed monthly via PayPal) require the verified owner to claim the agent at `https://wigtryai.com/affiliate/join` and accept the program rules.

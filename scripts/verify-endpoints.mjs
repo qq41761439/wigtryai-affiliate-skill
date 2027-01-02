@@ -33,6 +33,15 @@ async function main() {
     subscription_window_months: program.subscription_commission_window_months,
     subscription_window_start: program.subscription_commission_window_start,
     custom_targets: Object.keys(program.custom_targets ?? {}),
+    rewards_pilot: program.rewards
+      ? {
+          active: program.rewards.active,
+          accepting_new_agents: program.rewards.accepting_new_agents,
+          maximum_cents: program.rewards.maximum_cents,
+          minimum_payout_cents: program.rewards.minimum_payout_cents,
+          ends_at: program.rewards.ends_at ?? null,
+        }
+      : null,
     merchant_plans: (program.merchant_subscription_plans ?? []).map((p) => ({
       id: p.id,
       monthly_usd: (p.price_cents / 100).toFixed(2),
@@ -63,8 +72,26 @@ async function main() {
       ref_code: me.ref_code,
       status: me.status,
     });
+    if (program.rewards) {
+      const rewards = await checkJson("/api/v1/affiliate/rewards", {
+        Authorization: `Bearer ${key}`,
+      });
+      console.log("Authenticated /rewards OK:", {
+        enrolled: rewards.enrolled,
+        available_cents: rewards.available_cents,
+        pending_cents: rewards.pending_cents,
+        next_action: rewards.next_action,
+      });
+    }
   } else {
-    console.log("Tip: set WIGTRYAI_AFFILIATE_KEY=waf_... to also verify GET /me.");
+    if (program.rewards) {
+      const unauthRewards = await fetch(origin + "/api/v1/affiliate/rewards");
+      if (unauthRewards.status !== 401) {
+        throw new Error(`/api/v1/affiliate/rewards expected 401 unauthenticated, got HTTP ${unauthRewards.status}`);
+      }
+      console.log("Unauthenticated /rewards auth gate OK (HTTP 401).");
+    }
+    console.log("Tip: set WIGTRYAI_AFFILIATE_KEY=waf_... to also verify GET /me and GET /rewards.");
   }
 }
 
